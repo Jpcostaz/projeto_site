@@ -8,10 +8,10 @@ const direita = document.querySelector(".setadireita");
 
 direita.addEventListener("click", function () {
 
-    slideAtual++;
+    slideAtual--;
 
-    if (slideAtual >= slides.length) {
-        slideAtual = 0;
+    if (slideAtual < 0) {
+        slideAtual = slides.length - 1;
     }
 
     container.style.transform = `translateX(-${slideAtual * 100}%)`;
@@ -20,10 +20,10 @@ direita.addEventListener("click", function () {
 
 esquerda.addEventListener("click", function () {
 
-    slideAtual--;
+    slideAtual++;
 
-    if (slideAtual < 0) {
-        slideAtual = slides.length - 1;
+    if (slideAtual >= slides.length) {
+        slideAtual = 0;
     }
 
     container.style.transform = `translateX(-${slideAtual * 100}%)`;
