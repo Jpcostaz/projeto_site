@@ -24,4 +24,4 @@ Projeto desenvolvido com o objetivo de apresentar informações sobre eventos re
    git clone https://github.com/Jpcostaz/projeto_site.git
    ```
 2. Abra a pasta do projeto.
-3. Execute o arquivo `index.html` em seu navegador.
+3. Execute o arquivo `projeto.html` em seu navegador.
