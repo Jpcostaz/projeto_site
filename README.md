@@ -21,7 +21,7 @@ Projeto desenvolvido com o objetivo de apresentar informações sobre eventos re
 
 1. Clone este repositório:
    ```bash
-   git clone URL_DO_REPOSITORIO
+   git clone https://github.com/Jpcostaz/projeto_site.git
    ```
 2. Abra a pasta do projeto.
 3. Execute o arquivo `index.html` em seu navegador.
